@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build outputs & Electron packaging
+dist/
+dist-electron/
+release/
+*.tsbuildinfo
+*.map
+
+# Compiled native addons & bytecode
+*.node
+*.jsc
+native/velt_guard/build/
+
+# Local runtime data & exports
+Exports/
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Secrets, keys & license files (NEVER commit to Git)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.velt
+keys/
+velt-settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+npm-debug.log*

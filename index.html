@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>VELT</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="canvas-stage" class="canvas-stage">
+        <canvas id="wall-canvas" class="stage-layer"></canvas>
+        <canvas id="paint-canvas" class="stage-layer"></canvas>
+        <canvas id="overlay-canvas" class="stage-layer overlay-layer"></canvas>
+      </div>
+      <div id="hud-root" class="hud-root"></div>
+      <button
+        type="button"
+        id="hud-restore-pill"
+        class="hud-restore-pill hidden"
+        title="Показать панель инструментов (H)"
+      >
+        <span class="dot"></span>
+        <span>Показать панель (<kbd>H</kbd>)</span>
+      </button>
+      <div id="toast-container" class="toast-container" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
